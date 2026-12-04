@@ -1,123 +1,63 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Om%20Anand&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20RAG%20%C2%B7%20Agents%20%C2%B7%20Voice%20AI%20%C2%B7%20GPU&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=Om%20Anand&fontSize=50&fontColor=ffffff&fontAlignY=40&desc=I%20build%20AI%20systems%20and%20check%20that%20they%20work&descAlignY=64&descSize=16" width="100%"/>
 
 <p align="center">
-  <a href="https://omanand0.in"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+LLM+systems+that+actually+ship.;RAG+over+your+own+docs%2C+with+citations.;Agents+with+guardrails%2C+not+vibes.;CFD+on+the+GPU%2C+in+your+browser.;Linux+nerd.+Video+editor.+Builder." alt="typing intro"/></a>
+  <a href="https://omanand0.in">omanand0.in</a> ·
+  <a href="https://linkedin.com/in/omanand10">LinkedIn</a> ·
+  <a href="mailto:om.d3v.21@gmail.com">om.d3v.21@gmail.com</a> ·
+  <a href="https://youtube.com/@Om-Anand">YouTube</a>
 </p>
 
-<p align="center">
-  <a href="https://omanand0.in"><img src="https://img.shields.io/badge/Portfolio-omanand0.in-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/omanand10"><img src="https://img.shields.io/badge/LinkedIn-omanand10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:om.d3v.21@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://youtube.com/@Om-Anand"><img src="https://img.shields.io/badge/YouTube-Om--Anand-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-</p>
+AI Engineer Intern at **BrainChain Labs**, final-year B.Tech CSE. I build agents, RAG systems and voice AI in Python, and I don't trust anything I build until it's been checked against a baseline, a reference result or a test suite.
+
+Looking for AI / software engineering internships that turn full-time. Open to relocate.
 
 ---
 
-### whoami
+### By the numbers
 
-```python
-class OmAnand:
-    role      = "AI Engineer Intern @ BrainChain Labs"
-    studying  = "B.Tech CSE, final year (2027)"
-    based_in  = "Bhopal, India  ->  open to relocate"
-    building  = ["RAG systems", "multi-agent tools", "voice AI", "GPU simulations"]
-    shipped   = ["context-asr on PyPI", "merged PR in BitChord (v1.9)"]
-    off_hours = ["editing video", "ricing Linux", "breaking things on purpose"]
-
-    def looking_for(self):
-        return "AI / software engineering internships that turn into full-time"
-```
+| | |
+|:--|:--|
+| **20 s → 6 s** | response time I cut in a medical RAG assistant by bounding the context window and gating retrieval |
+| **2.05 → 0.91** | sedan drag error after my CI validation suite caught a wall-model bug in my GPU fluid solver |
+| **0.173 vs 0.166** | my solver's Strouhal number vs the published reference for flow past a cylinder |
+| **19** | end-to-end tests guarding the connector layer in Atlas (ownership, idempotency, webhook signatures) |
+| **1 merged PR** | in BitChord, a YouTube Music client, shipped to every user in v1.9 |
+| **~300K / ~100K** | Instagram / YouTube impressions on the AI short-form video I produce at BrainChain |
 
 ---
 
-### Things I've built
+### Proof: things I've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Windtunnel](https://github.com/Om-anand-0/windtunnel_vis)**
-<br/><sub>TypeScript · WebGPU · WGSL · Three.js</sub>
-
-A real lattice Boltzmann CFD solver running on your GPU, in the browser. Drop in any 3D car, watch the air move. Validated in CI against published references (Strouhal 0.173 vs 0.166), and interpolated walls cut sedan drag error from 2.05 to 0.91.
-
-</td>
-<td width="50%" valign="top">
-
-**[context-asr](https://pypi.org/project/context-asr/)** &nbsp;<img src="https://img.shields.io/pypi/v/context-asr?color=8B5CF6&label=pypi&style=flat-square"/>
-<br/><sub>Python · Whisper · spaCy</sub>
-
-Speech-to-text that notices what you're talking about. Mention "Game of Thrones" and it pulls in the right names, so *Daenerys Targaryen* stops coming out as "to Ennery's". `pip install context-asr`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**AI Digital Twin**
-<br/><sub>FastAPI · Qdrant · Llama 3.2 · VoxCPM · Docker</sub>
-
-Talk to a lip-synced 3D avatar of me. Whisper in, RAG over Qdrant, out through a TTS voice I fine-tuned with LoRA. Three isolated Docker services, so a TTS crash never takes the API down.
-
-</td>
-<td width="50%" valign="top">
-
-**[Analytics Q&A Agent](https://github.com/Om-anand-0/PocketToon_Assignment)**
-<br/><sub>Python · Instructor · SQLGlot · Slack</sub>
-
-Ask your database a question in Slack, get a table or chart back. Every query is parsed into an AST and checked (read-only, whitelisted tables) before it runs, and validator errors loop back so the agent fixes its own SQL.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Thumbnail Brain Test](https://github.com/Om-anand-0/Thumbnail-Brain-Test)**
-<br/><sub>Next.js · MediaPipe · Claude API</sub>
-
-Drops three thumbnail options into a fake YouTube feed and predicts which one eyes land on first, with a saliency model and face detection that run in about 100 ms.
-
-</td>
-<td width="50%" valign="top">
-
-**Swasth AI**
-<br/><sub>FastAPI · Ollama · Qdrant · SSE</sub>
-
-A medical RAG assistant that answers only from retrieved sources, streams replies live and asks before calling tools. I cut its latency from about 20 s to 6 s.
-
-</td>
-</tr>
-</table>
+| Project | What it does | Proof |
+|:--|:--|:--|
+| **[Windtunnel](https://windtunnel-vis.vercel.app/)** | Real-time lattice Boltzmann CFD on the GPU, in the browser (WebGPU / WGSL). Drop in any 3D car and watch the air move. | [Live demo](https://windtunnel-vis.vercel.app/) · validated in CI against cylinder, sphere and Ahmed body references · [code](https://github.com/Om-anand-0/windtunnel_vis) |
+| **[context-asr](https://pypi.org/project/context-asr/)** | Speech-to-text that notices the topic. Mention "Game of Thrones" and *Daenerys Targaryen* stops coming out as "to Ennery's". | `pip install context-asr` · Earnings-21 harness with no-context and oracle baselines, scored on term recall and WER |
+| **[Analytics Q&A Agent](https://github.com/Om-anand-0/PocketToon_Assignment)** | Ask a database a question in Slack, get a table, chart or cohort grid back. | One structured LLM call + 0.75 confidence gate · SQLGlot AST guardrails (read-only, whitelisted tables) · self-correcting retry loop · 3 test suites |
+| **ARIA + Atlas** | My voice-first chief of staff: speak a note, Claude files it, get a daily brief by voice. The same stack runs a client's 4-agent system. | NestJS · Vapi + ElevenLabs · GitHub (OAuth + HMAC webhooks), Calendar, YouTube and Vercel connectors · 19 e2e tests |
+| **Swasth AI** | Medical RAG assistant on local models that answers only from retrieved sources and asks consent before using tools. | FastAPI · Ollama · Qdrant · streams over SSE · 20 s → 6 s |
+| **[Thumbnail Brain Test](https://github.com/Om-anand-0/Thumbnail-Brain-Test)** | Predicts which YouTube thumbnail people look at first, inside a rendered home feed. | Saliency model + face detection in ~100 ms · scored against real YouTube Test & Compare winners |
+| **BitChord sleep timer** | Replaced fixed presets with any duration from 5 min to 12 h. | Merged PR #1134 · live in v1.9 |
 
 ---
 
-### Tech I reach for
+### Building right now
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,cpp,fastapi,nextjs,nodejs,nestjs,postgres,supabase,redis,docker,linux,nginx,githubactions,vercel,git&perline=8" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/RAG-Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-Claude%20%C2%B7%20OpenAI%20%C2%B7%20Gemini-191919?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Local-Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Speech-Whisper-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GPU-WebGPU%20%2F%20WGSL-005A9C?style=flat-square&logo=webgl&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Media-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Edit-Premiere%20%C2%B7%20After%20Effects-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white"/>
-  <img src="https://img.shields.io/badge/3D-Blender-F5792A?style=flat-square&logo=blender&logoColor=white"/>
-</p>
+- **ARIA as my second brain.** Turning my chief-of-staff stack into one command center for my projects, content and job hunt, with capture from voice, Telegram and WhatsApp, running in Docker on AWS.
+- **Lyrics styles for BitChord.** A full-screen mode where every word of a song becomes a glowing node in a graph, already synced on my phone. Eight more animated styles are next.
+- **Last Bench.** GATE CS prep notes with a co-founder: payments set up, Operating Systems notes first, promoted with AI-made reels on [@lastbench.gateprep](https://instagram.com/lastbench.gateprep).
+- **context-asr benchmark.** Finishing the full 11-call Earnings-21 run so this page can show real term-recall numbers.
 
 ---
 
 ### Stats
 
 <p align="center">
-  <img height="170" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
+
 <p align="center">
-  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <a href="https://git-wrapped.com/profiles/Om-anand-0"><img alt="My 2026 GitHub Wrapped" src="https://git-wrapped.com/api/github/wrapped-card?username=Om-anand-0&theme=0" width="600" /></a>
 </p>
 
 <p align="center">
@@ -126,5 +66,7 @@ A medical RAG assistant that answers only from retrieved sources, streams replie
     <img alt="contribution snake" src="https://raw.githubusercontent.com/Om-anand-0/Om-anand-0/output/github-snake.svg" />
   </picture>
 </p>
+
+<sub>Stack I actually ship with: Python, TypeScript, FastAPI, NestJS, Next.js, PostgreSQL, Qdrant, LangGraph, Instructor, Claude / OpenAI / Gemini APIs, Ollama, Whisper, Docker, WebGPU, FFmpeg.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%"/>
